@@ -49,7 +49,7 @@ export function HomePage() {
               <div className={styles.projectIntro}>
                 <p>
                   A place for a small finance team to manage recurring payments, and to fix the ones
-                  that fail. I’m building it now in React, TypeScript and Redux Toolkit.
+                  that fail. Built with React, TypeScript and Redux Toolkit.
                 </p>
                 <div className="button-row">
                   <a className="button button-dark" href="/project/">

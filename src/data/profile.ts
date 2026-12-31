@@ -4,10 +4,11 @@ export const profile = {
   github: 'https://github.com/aish1509',
   projectRepo: 'https://github.com/aish1509/payments-workspace',
 
+  liveApp: 'https://aish1509.github.io/payments-workspace/',
+
   // These links stay hidden on the site until they are filled in.
   linkedin: '',
   resume: '',
-  liveApp: '',
 };
 
 export const jobs = [
