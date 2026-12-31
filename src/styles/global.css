@@ -1,0 +1,189 @@
+:root {
+  --green: #0b6148;
+  --ink: #06291f;
+  --ink-soft: #3c5a50;
+  --pink: #ffb6d0;
+  --yellow: #ffc531;
+  --sky: #9ed0ff;
+  --orange: #ff7a4d;
+  --red: #a3231a;
+  --line: #e3ebe8;
+  --white: #ffffff;
+  --bounce: cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+h3 {
+  font-size: 25px;
+  line-height: 1.25;
+}
+
+strong {
+  font-weight: 600;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Dark ring with a white edge, so it shows on every background colour. */
+:focus-visible {
+  outline: 4px solid var(--ink);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--white);
+}
+
+/* Layout */
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 64px;
+}
+
+/* Headings */
+
+.display {
+  font-size: clamp(48px, 8.4vw, 112px);
+  line-height: 0.94;
+  letter-spacing: -0.025em;
+}
+
+.section-title {
+  font-size: clamp(38px, 4.8vw, 60px);
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+
+.item-title {
+  font-size: clamp(28px, 3.2vw, 40px);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+/* Buttons */
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button-yellow {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+.button-dark {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.button-outline {
+  border-color: currentcolor;
+  background: transparent;
+  color: inherit;
+}
+
+/* Payments */
+
+.amount {
+  font-variant-numeric: tabular-nums;
+}
+
+.status-paid {
+  color: var(--green);
+}
+
+.status-failed {
+  color: var(--red);
+}
+
+.status-retrying,
+.status-scheduled {
+  color: var(--ink-soft);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 32px;
+  }
+
+  article.columns {
+    row-gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,88 @@
+.top {
+  background: var(--green);
+  color: var(--white);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 540px) minmax(0, 1fr);
+  align-items: center;
+  gap: 48px 72px;
+  padding-block: 40px 96px;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 21px;
+}
+
+.intro h1 {
+  font-size: clamp(42px, 5vw, 64px);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+.project {
+  padding-block: 96px;
+  background: var(--pink);
+}
+
+.projectDetails {
+  padding-top: 44px;
+}
+
+.projectIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  font-size: 23px;
+  line-height: 1.42;
+}
+
+.experience {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  padding-block: 96px;
+}
+
+.period {
+  padding-top: 6px;
+  color: var(--ink-soft);
+}
+
+.ai {
+  padding-block: 88px;
+  background: var(--yellow);
+}
+
+.aiText {
+  margin-top: 20px;
+  font-size: 21px;
+}
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+}
+
+.skills dt {
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.skills dd {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: minmax(0, 580px);
+    padding-block: 24px 72px;
+  }
+}

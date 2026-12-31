@@ -1,0 +1,48 @@
+.panel {
+  padding: 26px clamp(20px, 2.6vw, 32px) 30px;
+  border-radius: 28px;
+  background: var(--white);
+}
+
+.list {
+  margin: 14px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 14px;
+  border-top: 2px solid var(--line);
+}
+
+.note {
+  display: block;
+  font-size: 17px;
+}
+
+.action {
+  width: 100%;
+  border-color: var(--green);
+  background: var(--green);
+  color: var(--white);
+}
+
+.action[data-status='retrying'] {
+  background: var(--line);
+  color: var(--ink);
+  cursor: progress;
+}
+
+.action[data-status='paid'] {
+  background: var(--white);
+  color: var(--green);
+}
+
+.hint {
+  margin-top: 18px;
+  font-size: 18px;
+}

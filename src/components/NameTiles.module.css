@@ -1,0 +1,54 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tile {
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  font-size: clamp(56px, 9vw, 116px);
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    border-radius 0.45s var(--bounce),
+    transform 0.45s var(--bounce),
+    background-color 0.3s,
+    color 0.3s;
+}
+
+.circle {
+  background: var(--yellow);
+  border-radius: 50%;
+}
+
+.square {
+  background: var(--pink);
+  border-radius: 0%;
+}
+
+.arch {
+  background: var(--sky);
+  border-radius: 50% 50% 0% 0%;
+}
+
+.leaf {
+  background: var(--white);
+  border-radius: 0% 50% 0% 50%;
+  color: var(--green);
+}
+
+.tilted {
+  background: var(--ink);
+  border-radius: 24%;
+  color: var(--pink);
+  transform: rotate(-6deg);
+}
+
+.drop {
+  background: var(--orange);
+  border-radius: 0% 50% 50% 50%;
+}

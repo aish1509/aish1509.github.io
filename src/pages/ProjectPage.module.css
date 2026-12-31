@@ -1,0 +1,54 @@
+.top {
+  background: var(--pink);
+}
+
+/* The extra space at the bottom is where the table card overlaps. */
+.hero {
+  padding-block: 56px 200px;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px 72px;
+  padding-top: 36px;
+}
+
+.summary > p {
+  flex: 1 1 320px;
+  max-width: 32em;
+  font-size: 23px;
+  line-height: 1.42;
+}
+
+.demo {
+  padding-bottom: 96px;
+  background: var(--green);
+  color: var(--white);
+  font-size: 21px;
+}
+
+.demo p {
+  max-width: 34em;
+}
+
+.overlap {
+  position: relative;
+  top: -128px;
+  margin-bottom: -72px;
+}
+
+.priorities {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-block: 96px;
+}
+
+.ai {
+  padding-block: 88px;
+  background: var(--yellow);
+  font-size: 21px;
+}
