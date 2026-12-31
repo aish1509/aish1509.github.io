@@ -20,7 +20,7 @@ const priorities = [
   },
   {
     title: 'Small parts, tested well',
-    text: 'Buttons, fields and tables will live in Storybook. Tests with Jest and React Testing Library will check what people do, not how the code is written.',
+    text: 'Buttons, fields and messages live in Storybook. Tests with Jest and React Testing Library check what people do, not how the code is written.',
   },
 ];
 
@@ -38,17 +38,15 @@ export function ProjectPage() {
             <div className={styles.summary}>
               <p>
                 When a recurring payment fails, someone has to find it, work out why and fix it.
-                This app helps a small finance team do that in one place. I’m building it now.
+                This app helps a small finance team do that in one place.
               </p>
               <div className="button-row">
-                <a className="button button-dark" href={profile.projectRepo}>
+                <a className="button button-dark" href={profile.liveApp}>
+                  Open the app
+                </a>
+                <a className="button button-outline" href={profile.projectRepo}>
                   View the code
                 </a>
-                {profile.liveApp && (
-                  <a className="button button-outline" href={profile.liveApp}>
-                    Open the app
-                  </a>
-                )}
               </div>
             </div>
           </section>
@@ -60,14 +58,14 @@ export function ProjectPage() {
               <PaymentsTable />
             </div>
             <p>
-              This is a working sketch of the main screen, with made-up data. Filter the list, or
-              retry the payments that failed.
+              This is a small preview with made-up data. Filter the list, or retry the payments that
+              failed. The full app does much more.
             </p>
           </div>
         </section>
 
         <section className={`container ${styles.priorities}`}>
-          <h2 className="section-title">What I’m focusing on</h2>
+          <h2 className="section-title">What it focuses on</h2>
           {priorities.map((priority) => (
             <article key={priority.title} className="columns">
               <h3 className="item-title">{priority.title}</h3>
@@ -78,11 +76,12 @@ export function ProjectPage() {
 
         <section className={styles.ai}>
           <div className="container columns">
-            <h2 className="section-title">How I’m using AI on this project</h2>
+            <h2 className="section-title">How AI was used on this project</h2>
             <p>
-              I’m building this with Cursor and Claude Code. As it grows, the repo will hold the
-              coding, testing and accessibility rules they follow, along with notes on what I
-              changed and why.
+              Claude wrote the first version from an agreed brief and a set of written rules. The
+              rules, the decisions and the mistakes caught along the way are all{' '}
+              <a href={`${profile.projectRepo}/blob/main/docs/ai-notes.md`}>in the repo</a>,
+              including a bug that every check had missed.
             </p>
           </div>
         </section>
